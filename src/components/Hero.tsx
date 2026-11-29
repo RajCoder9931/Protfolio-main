@@ -122,7 +122,7 @@ const Hero = () => {
 
   return (
     <section id="home" className="relative overflow-hidden bg-white text-ink">
-      <div className="section-shell relative pb-14 pt-28 sm:pt-36">
+      <div className="section-shell relative pb-14 pt-28 ">
         <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-line bg-paper px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-muted">
@@ -166,12 +166,12 @@ const Hero = () => {
               </button>
             </div>
 
-            <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-muted">
+            {/* <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-muted">
               <a href={PROFILE.github} target="_blank" rel="noreferrer" className="font-medium hover:text-ink">GitHub</a>
               <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" className="font-medium hover:text-ink">LinkedIn</a>
               <a href={PROFILE.instagram} target="_blank" rel="noreferrer" className="font-medium hover:text-ink">Instagram {PROFILE.instagramHandle}</a>
               <a href={waLink('Hi Ravi, I saw your portfolio and want to discuss a project.')} target="_blank" rel="noreferrer" className="font-medium hover:text-ink">WhatsApp</a>
-            </div>
+            </div> */}
           </div>
 
           {/* Original photo treatment: circular framed photo, like the first portfolio */}

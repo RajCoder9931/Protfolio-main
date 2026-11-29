@@ -9,8 +9,8 @@ export const PROFILE = {
   email: 'tiwariraviraj50@gmail.com',
   github: 'https://github.com/RajCoder9931/',
   linkedin: 'https://www.linkedin.com/in/ravi-raj-tiwari-7770a724b/',
-  instagram: 'https://www.instagram.com/theviralbihari04',
-  instagramHandle: '@theviralbihari04',
+  instagram: 'https://www.instagram.com/raviraj6771_',
+  instagramHandle: '@raviraj6771_',
   // Shown publicly for urgent enquiries. wa.me link built from this.
   whatsappNumber: '919931993138',
   roles: [
